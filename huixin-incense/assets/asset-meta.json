@@ -1,0 +1,130 @@
+{
+  "statue": {
+    "file": "statue.bin",
+    "count": 100000,
+    "stride": 7,
+    "layout": [
+      "x",
+      "y",
+      "z",
+      "nx",
+      "ny",
+      "nz",
+      "luminance"
+    ],
+    "byteOrder": "little-endian",
+    "coordinateSystem": "y-up, front +z, bounding-box center at origin",
+    "bounds": {
+      "min": [
+        -1.4257123076860267,
+        -2.2,
+        -1.286765086262461
+      ],
+      "max": [
+        1.4257123076860267,
+        2.2,
+        1.286765086262461
+      ]
+    },
+    "sampledBounds": {
+      "min": [
+        -1.4256389141082764,
+        -2.1998865604400635,
+        -1.2858035564422607
+      ],
+      "max": [
+        1.4256422519683838,
+        2.199932336807251,
+        1.2866041660308838
+      ]
+    },
+    "original": {
+      "vertices": 249998,
+      "textureCoordinates": 285868,
+      "faces": 500000,
+      "bounds": {
+        "min": [
+          -0.34533798694610596,
+          -0.5338870286941528,
+          -0.3129189908504486
+        ],
+        "max": [
+          0.34533798694610596,
+          0.5318869948387146,
+          0.31044501066207886
+        ]
+      }
+    },
+    "scale": 4.128454909620255,
+    "bowlCenter": [
+      0.0,
+      -0.8215624571291057,
+      1.037220585232553
+    ],
+    "sampling": {
+      "method": "uniform triangle-area weighted",
+      "seed": 8642
+    },
+    "depthProxy": {
+      "positions": "depth-positions.bin",
+      "indices": "depth-indices.bin",
+      "vertexCount": 19812,
+      "indexCount": 121350,
+      "positionType": "float32",
+      "indexType": "uint32",
+      "byteOrder": "little-endian",
+      "voxelSize": 0.05
+    }
+  },
+  "cakes": {
+    "file": "cakes.png",
+    "size": [
+      2496,
+      1664
+    ],
+    "boxes": [
+      [
+        406,
+        264,
+        583,
+        539
+      ],
+      [
+        957,
+        266,
+        579,
+        537
+      ],
+      [
+        1548,
+        261,
+        541,
+        542
+      ],
+      [
+        424,
+        862,
+        545,
+        541
+      ],
+      [
+        973,
+        863,
+        543,
+        543
+      ],
+      [
+        1538,
+        864,
+        561,
+        540
+      ]
+    ],
+    "boxFormat": "[x, y, width, height] in source-image pixels, row-major",
+    "backgroundApproxRgb": [
+      69,
+      109,
+      76
+    ]
+  }
+}

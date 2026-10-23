@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="description" content="以鼠标引香，让惠安女石雕与六式香饼，在粒子的聚散间重新相遇。惠心·香承数字交互作品。">
+  <title>惠心 · 香承 — 以香为引，万粒成形</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230b0b0c'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-size='42' fill='white' font-family='serif'%3E香%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="experience" aria-label="惠心香承粒子交互作品" data-stage="observe">
+    <div id="canvas-host" aria-label="粒子作品画面，移动鼠标扰动，拖动转向，长按散开"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="header">
+      <a class="wordmark" href="#" id="home" aria-label="惠心香承，回到观形"><span class="seal" aria-hidden="true">惠</span><span>惠心<span class="middle-dot">·</span>香承<small>HUIXIN · XIANGCHENG</small></span></a>
+      <nav class="chapters" aria-label="体验阶段">
+        <button data-stage="observe" aria-current="step"><span>01</span>观形</button>
+        <i aria-hidden="true"></i>
+        <button data-stage="choose"><span>02</span>选香</button>
+        <i aria-hidden="true"></i>
+        <button data-stage="smoke"><span>03</span>引烟</button>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-button" id="theme" aria-label="切换到白底" title="切换黑白底"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 4.5a7.5 7.5 0 0 1 0 15Z" fill="currentColor" stroke="none"/></svg></button>
+        <button class="about-button" id="about">作品说明 <span>↗</span></button>
+      </div>
+    </header>
+
+    <section class="intro" aria-labelledby="hero-title">
+      <p class="eyebrow"><span class="short-rule"></span>闽南文化 · 数字香境</p>
+      <div class="copy-block" id="copy-block">
+        <h1 id="hero-title">以香为引，<br>万粒成形。</h1>
+        <p class="description" id="description">石有其形，香有余韵。<br>让一次轻触，唤醒惠安的温柔。</p>
+      </div>
+      <button class="primary-action" id="primary" disabled><span id="primary-label">选一枚香饼</span><svg viewBox="0 0 28 16" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></button>
+      <p class="chapter-caption" id="chapter-caption">从一尊石雕，开始一场香的旅程。</p>
+    </section>
+
+    <aside class="object-caption" id="object-caption" aria-label="当前展品">
+      <span class="object-index" id="object-index">I</span>
+      <div><p id="object-name">惠安女 · 承香</p><span id="object-material">白麻石的形，粒子的息</span></div>
+      <span class="caption-line" aria-hidden="true"></span>
+    </aside>
+
+    <section class="cake-picker" id="cake-picker" aria-label="选择香饼" hidden>
+      <div class="picker-heading"><span>六式香饼</span><span class="picker-note">选择一式，细看其纹</span></div>
+      <div class="cake-list" id="cake-list"></div>
+    </section>
+
+    <div class="loading" id="loading" role="status"><span class="loading-mark" aria-hidden="true"></span><span id="loading-text">正在聚拢石与香的记忆</span><small id="loading-detail">准备交互画面</small></div>
+    <div class="error-panel" id="error-panel" role="alert" hidden><p>画面暂未展开</p><span id="error-detail"></span><button id="retry">重新加载 <span>↗</span></button></div>
+
+    <footer class="footer">
+      <div class="interaction-guide" id="guide"><span class="mouse-icon" aria-hidden="true"></span><span id="guide-text">移动扰动<span class="guide-separator">/</span>拖动转向<span class="guide-separator">/</span>长按散开</span></div>
+      <div class="hold-progress" id="hold-progress" aria-hidden="true"><span></span><small id="hold-label">松开，形自归来</small></div>
+      <div class="footer-tools">
+        <button id="reset" title="回到观形，恢复初始视角">归位</button><span class="tool-divider" aria-hidden="true"></span>
+        <button id="pause" aria-label="暂停动态" title="暂停动态"><svg id="pause-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3v10M11 3v10"/></svg></button>
+        <button id="fullscreen" aria-label="进入全屏" title="进入全屏"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4"/></svg></button>
+      </div>
+    </footer>
+    <div class="cursor-halo" id="cursor-halo" aria-hidden="true"><span id="cursor-label"></span></div>
+    <p class="sr-only" id="announcement" aria-live="polite"></p>
+  </main>
+
+  <dialog id="about-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" id="close-about" aria-label="关闭作品说明">×</button>
+    <p class="eyebrow">ABOUT THE EXPERIENCE</p>
+    <h2 id="dialog-title">承的是香，<br>也是一方风土。</h2>
+    <p>《惠心 · 香承》以惠安女石雕香器与六式纹样香饼为起点，让凝固的石、流动的烟与鼠标的动作相遇。</p>
+    <div class="about-steps"><div><span>01 / 观形</span><p>移动鼠标触动粒子；拖动转向。静止长按，石的形态逐渐散开，松开后重新凝聚。</p></div><div><span>02 / 选香</span><p>选择一款香饼，观看其纹样在粒子中显现，再将它置入香盘。</p></div><div><span>03 / 引烟</span><p>移动鼠标牵引烟流。长按让烟粒凝成所选香饼的纹样，松开后回归流动。</p></div></div>
+    <details><summary>创作与参考</summary><p>惠安女使用原始三维模型表面采样；香饼以原始图片采样呈现浅层空间效果。香饼名称为本交互作品的视觉命名，燃烧与烟气为艺术化表达。</p><p>交互研究参考 <a href="https://www.inkx.cc/artwork/" target="_blank" rel="noopener noreferrer">In_K 的生成式视觉</a>、<a href="https://mrdoob.com/lab/javascript/webgl/particles/magicdust.html" target="_blank" rel="noopener noreferrer">Mr.doob · Magic Dust</a> 与 <a href="https://api.team-lab.cn/ew/circulatinguniverse-waterparticles-phenomena/phenomena/" target="_blank" rel="noopener noreferrer">teamLab 的水粒子作品</a>。素材与文化叙事沿用《惠心 · 香承》原设计。</p></details>
+    <p class="dialog-footnote">用鼠标慢慢探索，也可以用 Tab 切换控件。<br>尊重系统的减少动态效果设置。</p>
+  </dialog>
+  <noscript><div class="noscript">请启用 JavaScript 以体验粒子交互。</div></noscript>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
